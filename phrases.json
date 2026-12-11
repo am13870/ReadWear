@@ -1,0 +1,53 @@
+{
+  "1": {
+    "lost":      ["{arrow} {dest}", "{dest} {arrow}", "{arrow} room {dest}"],
+    "wandering": ["{arrow} {dest}", "{room} {arrow}", "{arrow} {dest}"],
+    "focused":   ["{arrow} {dest}", "{dest} {arrow}"]
+  },
+
+  "2": {
+    "lost": [
+      "{arrow} lost now?",
+      "{arrow} {dest}. probably.",
+      "{arrow} you've been here before",
+      "{arrow} remember this place?",
+      "{arrow} soon... {dest}"
+    ],
+    "wandering": [
+      "{arrow} {dest}, eventually",
+      "{arrow} curious, aren't you",
+      "{arrow} that wall again?",
+      "{arrow} are these helpful?",
+      "{arrow} the long way it is"
+    ],
+    "focused": [
+      "{arrow} {dest}. you knew that",
+      "{arrow} in a hurry?",
+      "{arrow} everyone goes this way",
+      "{arrow} keep going"
+    ]
+  },
+
+  "3": {
+    "lost": [
+      "{arrow} I moved it. sorry",
+      "{arrow} {steps} steps. I counted",
+      "{arrow} I don't know either",
+      "{arrow} wayfinding is hard!",
+      "{arrow} keep walking"
+    ],
+    "wandering": [
+      "{arrow} losing your way",
+      "{arrow} who was there before?",
+      "{arrow} push the wall",
+      "{arrow} some walls went down",
+      "{arrow} where are you going?"
+    ],
+    "focused": [
+      "{arrow} {dest}. as expected",
+      "{arrow} a few more steps",
+      "{arrow} go, go, go ",
+      "{arrow} want to get there fast?"
+    ]
+  }
+}
